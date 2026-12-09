@@ -1,76 +1,90 @@
+
 <div align="center">
 
-# nicholasgp
+# ｎｉｃｈｏｌａｓｇｐ
 
-![Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=developer+%26+gamer%3Bfounder+of+Nicholas+Game+Productions%3Bowner+of+NicholasSMP%3Bcreator+of+NGP+Client+R20%3Blate+nights.+good+music.+endless+projects.%3Bmy+heart+belongs+to+Maya+%E2%99%A1&font=monospace&size=24&color=E6EDF3&width=800&height=65&duration=3500&pause=1000&center=true&vCenter=true&repeat=true)
+![NGP](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=developer+by+choice%2C+gamer+by+nature.%3Bthe+person+behind+Nicholas+Game+Productions.%3Bcreating+things+I+wish+already+existed.%3Blate+nights%2C+good+music%2C+endless+projects.%3Bmy+favorite+person%2C+my+favorite+everything+%E2%80%94+Maya+%E2%99%A1&font=monospace&size=21&color=C9D1D9&width=850&height=65&duration=3800&pause=1200&center=true&vCenter=true&repeat=true)
 
-[![Website](https://img.shields.io/badge/Website-englishisfun.site-181818?style=for-the-badge)](https://englishisfun.site)
-[![GitHub](https://img.shields.io/badge/GitHub-nicholasgp-181818?style=for-the-badge&logo=github)](https://github.com/nicholasgameproductions-rgb)
+`WEBSITES` · `CLIENTS` · `SERVERS` · `SOFTWARE`
+
+[website](https://englishisfun.site) / [projects](https://github.com/nicholasgameproductions-rgb?tab=repositories) / [minecraft server](https://nicholasgp.englishisfun.site)
 
 </div>
 
-## about me
+---
 
-hey, i'm nicholas.
+### a little about me
 
-i enjoy programming, gaming, running servers and turning random ideas into actual projects.
+I'm Nicholas. I make things, break things, fix things, and somehow end up starting another project.
 
-usually working on something new, listening to music, or fixing something i probably broke myself.
+Most of my time goes into development, gaming, music, and making things that are actually fun to use.
 
-- founder of Nicholas Game Productions
-- owner of NicholasSMP
-- creator of NGP Client
-- always experimenting with new technology
-- happily taken by my favorite person, Maya ♡
+```yaml
+name: Nicholas
+alias: nicholasgp
+organization: Nicholas Game Productions
+interests:
+  - software development
+  - web infrastructure
+  - minecraft development
+  - gaming
+  - music
+status: probably working on something
+favorite_person: Maya ♡
+```
 
-## my projects
+---
 
-| Project | Description |
+### selected projects
+
+| Project | What it is |
 | :--- | :--- |
-| [NGP Client R20](https://github.com/nicholasgameproductions-rgb/ngpclientfr) | Customized browser-based Minecraft client |
-| [NicholasSMP](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus) | Minecraft multiplayer community |
-| [NGP Typing SVG](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg) | Animated SVG text generator |
-| [Eaglercraft NGP](https://github.com/nicholasgameproductions-rgb/Eagler1.12ngp) | Eaglercraft development project |
+| **[NGP Client R20](https://github.com/nicholasgameproductions-rgb/ngpclientfr)** | A customized Minecraft experience, built for the browser. |
+| **[NicholasSMP](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus)** | My own Minecraft server and community. |
+| **[NGP Typing SVG](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg)** | An independent animated SVG generator. |
+| **[Eaglercraft NGP](https://github.com/nicholasgameproductions-rgb/Eagler1.12ngp)** | Browser-based Minecraft development. |
 
-## technologies
+More projects are always in the works.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript)
-![HTML](https://img.shields.io/badge/HTML-181818?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-181818?style=for-the-badge&logo=css)
-![Java](https://img.shields.io/badge/Java-181818?style=for-the-badge&logo=openjdk)
-![Node.js](https://img.shields.io/badge/Node.js-181818?style=for-the-badge&logo=nodedotjs)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-181818?style=for-the-badge&logo=webassembly)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-181818?style=for-the-badge&logo=cloudflare)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github)
+---
 
-## NicholasSMP
+### things I work with
 
-Survival • OneBlock • Pillars • KitPvP • Dungeons
+<div align="center">
 
-**Version:** 1.12.2
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript)
+![Java](https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk)
+![HTML](https://img.shields.io/badge/HTML-161b22?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-161b22?style=for-the-badge&logo=css)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-161b22?style=for-the-badge&logo=webassembly)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-161b22?style=for-the-badge&logo=cloudflare)
+![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git)
+![MySQL](https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql)
 
-**Server address:**
+</div>
 
-`nicholasgp.englishisfun.site`
+---
 
-## currently working on
+### NicholasSMP
 
-- Improving NGP Client R20
-- Expanding NicholasSMP
-- Developing custom Minecraft plugins
-- Creating independent web services
-- Whatever random idea I have next
+My Minecraft server. A place to play, compete, build, and meet people.
+
+**Survival / OneBlock / Pillars / KitPvP / Dungeons**
+
+```text
+Server: nicholasgp.englishisfun.site
+Version: 1.12.2
+```
 
 ---
 
 <div align="center">
 
-building things I enjoy, for people who enjoy them.
+![Personal](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=some+things+are+worth+more+than+any+project.%3Bmy+favorite+person+is+Maya+%E2%99%A1%3Bin+a+world+full+of+people%2C+I'd+still+choose+you.&size=18&color=D990AE&width=700&height=50&duration=4000&pause=1500&center=true&repeat=true)
 
-**Nicholas Game Productions**
+<sub>nicholas game productions © 2026</sub>
 
-♡ Maya
-
-<sub>Animated header powered by my own NGP Typing SVG.</sub>
+<sub>made with my own tools, hosted on my own infrastructure.</sub>
 
 </div>
