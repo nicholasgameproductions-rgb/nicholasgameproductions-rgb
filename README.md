@@ -22,7 +22,7 @@ i run Nicholas Game Productions, develop NGP Client and manage my own Minecraft 
 - **[NGP Client R20](https://github.com/nicholasgameproductions-rgb/ngpclientfr)** — browser-based Minecraft client.
 - **[NicholasSMP](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus)** — my Minecraft server.
 - **[NGP Typing SVG](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg)** — my own animated SVG service.
-- **[englishisfun.site](https://englishisfun.site)** — my website.
+- **[https://ngp-hub.nicholasgameproductions](https://ngp-hub.nicholasgameproductions.workers.dev)** — my website.
 
 ### stuff i use
 
