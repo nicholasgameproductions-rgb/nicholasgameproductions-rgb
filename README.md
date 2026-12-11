@@ -1,28 +1,39 @@
-
 <div align="center">
 
 # nicholasgp
 
-![Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=developer+%26+gamer%3Bnicholas+game+productions%3Bcreator+of+NGP+Client%3Bowner+of+NicholasSMP%3Bprobably+working+on+something%3Bhappily+taken+by+Maya+%E2%99%A1&font=monospace&size=22&color=C9D1D9&width=750&height=60&duration=3200&pause=1200&center=true&vCenter=true&repeat=true)
+![Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=developer+%26+gamer%3Bbuilding+ngp.lol%3Bcreator+of+NGP+Client%3Bowner+of+NicholasSMP%3Bprobably+working+on+something%3Bhappily+taken+by+Maya+%E2%99%A1&font=monospace&size=22&color=E5B6CB&width=750&height=60&duration=3200&pause=1200&center=true&vCenter=true&repeat=true)
 
-[website](https://englishisfun.site) · [repositories](https://github.com/nicholasgameproductions-rgb?tab=repositories)
+[ngp.lol](https://nicholasgp.lol/) · [my client](https://nicholasgp.lol/client/) · [discord](https://discord.gg/hNwd7EcJH) · [repos](https://github.com/nicholasgameproductions-rgb?tab=repositories)
 
 </div>
 
-### about me
+### hey, i'm nicholas
 
-hey, i'm nicholas (nicholasgp).
+i like tech, coding, minecraft and music. half the stuff here started with me thinking "i could probably make that better."
 
-i'm into tech, programming, gaming and music. most of my projects started because i wanted something that didn't exist or wanted to make something better.
+i run Nicholas Game Productions, work on NGP Client and host NicholasSMP.
 
-i run Nicholas Game Productions, develop NGP Client and manage my own Minecraft server.
+### what i'm working on
 
-### my projects
+| project | about |
+| --- | --- |
+| **[NGP.lol](https://nicholasgp.lol/)** | my site, custom profiles, accounts, music and dev tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-hub) |
+| **[NGP Client R20](https://nicholasgp.lol/client/)** | Minecraft 1.12.2 in your browser. [WASM](https://nicholasgp.lol/client/wasm/) / [JS](https://nicholasgp.lol/client/js/) / [source](https://github.com/nicholasgameproductions-rgb/ngpclientfr) |
+| **[NicholasSMP](https://nicholasgp.lol/server/)** | my survival server, custom plugins and minigames. [status bot](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus) |
+| **[NGP Typing SVG](https://nicholasgp.lol/tools/?tool=typing)** | the thing making the text above move. [source](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg) |
 
-- **[NGP Client R20](https://github.com/nicholasgameproductions-rgb/ngpclientfr)** — browser-based Minecraft client.
-- **[NicholasSMP](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus)** — my Minecraft server.
-- **[NGP Typing SVG](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg)** — my own animated SVG service.
-- **[https://ngp-hub.nicholasgameproductions](https://ngp-hub.nicholasgameproductions.workers.dev)** — my website.
+### nicholassmp
+
+**1.12.2 / Season 2**
+
+survival · oneblock · kitpvp · pillars · dungeons
+
+```
+nicholasgp.englishisfun.site
+```
+
+[server status](https://nicholasgp.lol/server/) · [play](https://nicholasgp.lol/client/) · [vote](https://topeaglerservers.com/vote/2fd704c0)
 
 ### stuff i use
 
@@ -36,15 +47,6 @@ i run Nicholas Game Productions, develop NGP Client and manage my own Minecraft 
 ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github)
 ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql)
 
-### NicholasSMP
-
-**1.12.2 · Survival · OneBlock · KitPvP · Pillars · Dungeons**
-
-server address:
-```
-nicholasgp.englishisfun.site
-```
-
 ---
 
 <div align="center">
@@ -52,8 +54,6 @@ nicholasgp.englishisfun.site
 ![Maya](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=taken+by+Maya+%E2%99%A1%3Bmy+favorite+person+since+we+met.%3Blove+you%2C+ml.&font=monospace&size=19&color=D99AB5&width=650&height=55&duration=3500&pause=2000&center=true&vCenter=true&repeat=true)
 
 glad we met, Maya ♡
-
-<br>
 
 <sub>nicholasgp / Nicholas Game Productions</sub>
 
