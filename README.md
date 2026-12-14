@@ -30,7 +30,7 @@ i run Nicholas Game Productions, work on NGP Client and host NicholasSMP.
 survival · oneblock · kitpvp · pillars · dungeons
 
 ```
-nicholasgp.englishisfun.site
+play.nicholasgp.lol
 ```
 
 [server status](https://nicholasgp.lol/server/) · [play](https://nicholasgp.lol/client/) · [vote](https://topeaglerservers.com/vote/2fd704c0)
