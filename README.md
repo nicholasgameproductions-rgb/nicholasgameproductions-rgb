@@ -12,7 +12,7 @@
 
 i like tech, coding, minecraft and music. half the stuff here started with me thinking "i could probably make that better."
 
-i run Nicholas Game Productions, work on NGP Client and host NicholasSMP.
+i run Nicholas Game Productions, build web apps and browser games, and host NicholasSMP. most of my projects live here.
 
 ### what i'm working on
 
@@ -21,6 +21,9 @@ i run Nicholas Game Productions, work on NGP Client and host NicholasSMP.
 | **[NGP.lol](https://nicholasgp.lol/)** | my site, custom profiles, accounts, music and dev tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-hub) |
 | **[NGP Client R20](https://nicholasgp.lol/client/)** | Minecraft 1.12.2 in your browser. [WASM](https://nicholasgp.lol/client/wasm/) / [JS](https://nicholasgp.lol/client/js/) / [source](https://github.com/nicholasgameproductions-rgb/ngpclientfr) |
 | **[NicholasSMP](https://nicholasgp.lol/server/)** | my survival server, custom plugins and minigames. [status bot](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus) |
+| **[NGP Connect](https://chat.nicholasgp.lol/)** | my chat and community app. [source](https://github.com/nicholasgameproductions-rgb/ngp-connect) |
+| **[ngpmath](https://math.nicholasgp.lol/)** | browser games, favorites and a bit of snow. [source](https://github.com/nicholasgameproductions-rgb/ngpmath) |
+| **[NGP AI](https://ai.nicholasgp.lol/)** | lightweight cloud AI chat workspace. [source](https://github.com/nicholasgameproductions-rgb/ngp-ai) |
 | **[NGP Typing SVG](https://nicholasgp.lol/tools/?tool=typing)** | the thing making the text above move. [source](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg) |
 
 ### nicholassmp
