@@ -2,41 +2,46 @@
 
 # nicholasgp
 
-![Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=developer+%26+gamer%3Bbuilding+ngp.lol%3Bcreator+of+NGP+Client%3Bowner+of+NicholasSMP%3Bprobably+working+on+something%3Bhappily+taken+by+Maya+%E2%99%A1&font=monospace&size=22&color=E5B6CB&width=750&height=60&duration=3200&pause=1200&center=true&vCenter=true&repeat=true)
+![Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/api?lines=developer+%26+gamer%3Bbuilding+NGP%3Bcreator+of+NGP+Client%3BNicholasSMP+Season+3%3Bprobably+working+on+something%3Bhappily+taken+by+Maya+%E2%99%A1&font=monospace&size=22&color=E5B6CB&width=750&height=60&duration=3200&pause=1200&center=true&vCenter=true&repeat=true)
 
-[ngp.lol](https://nicholasgp.lol/) · [my client](https://nicholasgp.lol/client/) · [discord](https://discord.gg/hNwd7EcJH) · [repos](https://github.com/nicholasgameproductions-rgb?tab=repositories)
+[website](https://nicholasgp.lol/) · [my client](https://nicholasgp.lol/client/) · [discord](https://discord.gg/hNwd7EcJH) · [repos](https://github.com/nicholasgameproductions-rgb?tab=repositories)
 
 </div>
 
 ### hey, i'm nicholas
 
-i like tech, coding, minecraft and music. half the stuff here started with me thinking "i could probably make that better."
+i'm into coding, minecraft, music and pretty much anything tech. most of my projects started because i wanted something that didn't exist yet (or i thought i could make it better).
 
-i run Nicholas Game Productions, build web apps and browser games, and host NicholasSMP. most of my projects live here.
+i run Nicholas Game Productions and NicholasSMP. lately i've been working on browser games, web apps, custom minecraft plugins and AI.
 
-### what i'm working on
+### my projects
 
 | project | about |
-| --- | --- |
-| **[NGP.lol](https://nicholasgp.lol/)** | my site, custom profiles, accounts, music and dev tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-hub) |
-| **[NGP Client R20](https://nicholasgp.lol/client/)** | Minecraft 1.12.2 in your browser. [WASM](https://nicholasgp.lol/client/wasm/) / [JS](https://nicholasgp.lol/client/js/) / [source](https://github.com/nicholasgameproductions-rgb/ngpclientfr) |
-| **[NicholasSMP](https://nicholasgp.lol/server/)** | my survival server, custom plugins and minigames. [status bot](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus) |
-| **[NGP Connect](https://chat.nicholasgp.lol/)** | my chat and community app. [source](https://github.com/nicholasgameproductions-rgb/ngp-connect) |
-| **[ngpmath](https://math.nicholasgp.lol/)** | browser games, favorites and a bit of snow. [source](https://github.com/nicholasgameproductions-rgb/ngpmath) |
-| **[NGP AI](https://ai.nicholasgp.lol/)** | lightweight cloud AI chat workspace. [source](https://github.com/nicholasgameproductions-rgb/ngp-ai) |
-| **[NGP Typing SVG](https://nicholasgp.lol/tools/?tool=typing)** | the thing making the text above move. [source](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg) |
+| :--- | :--- |
+| **[NGP Hub](https://nicholasgp.lol/)** | my main site, custom profiles, music, Discord presence and dev tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-hub) |
+| **[NGP Client R20](https://nicholasgp.lol/client/)** | custom Eaglercraft 1.12.2 client with music, themes, graphics settings and controller support. [WASM](https://nicholasgp.lol/client/wasm/) / [JS](https://nicholasgp.lol/client/js/) / [source](https://github.com/nicholasgameproductions-rgb/ngpclientfr) |
+| **[NicholasSMP](https://nicholasgp.lol/server/)** | Season 3 of my survival server, with custom plugins, dungeons and minigames. [status bot](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus) |
+| **[NGP Connect](https://chat.nicholasgp.lol/)** | DMs, communities, voice calls, screen sharing and customizable profiles. |
+| **[ngpmath](https://math.nicholasgp.lol/)** | browser games, favorites, history and a bit of snow. [source](https://github.com/nicholasgameproductions-rgb/ngpmath) |
+| **[NGP AI](https://ai.nicholasgp.lol/)** | cloud AI chat workspace with multiple models, research and coding tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-ai) |
+| **[FRAI](https://frai-ngp.woollyravioli17.chatgpt.site/)** | separate experimental AI project where i'm working on my own Transformer and reasoning system. |
+| **[NGP Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/)** | my animated text generator for SVG and GIF embeds (including the one above). [source](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg) |
+
+[all my public repos](https://github.com/nicholasgameproductions-rgb?tab=repositories) · [service status](https://nicholasgp.lol/status/)
 
 ### nicholassmp
 
-**1.12.2 / Season 2**
+**Season 3**
 
-survival · oneblock · kitpvp · pillars · dungeons
+survival with no keep inventory, custom dungeons, clans, bounties, maces, player orders, economy, FFA, crates, oneblock and minigames.
+
+**join:**
 
 ```
 play.nicholasgp.lol
 ```
 
-[server status](https://nicholasgp.lol/server/) · [play](https://nicholasgp.lol/client/) · [vote](https://topeaglerservers.com/vote/2fd704c0)
+[server info](https://nicholasgp.lol/server/) · [play in browser](https://nicholasgp.lol/client/) · [vote](https://topeaglerservers.com/vote/2fd704c0)
 
 ### stuff i use
 
@@ -48,6 +53,8 @@ play.nicholasgp.lol
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-161b22?style=flat-square&logo=webassembly)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-161b22?style=flat-square&logo=cloudflare)
 ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python)
+![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite)
 ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql)
 
 ---
