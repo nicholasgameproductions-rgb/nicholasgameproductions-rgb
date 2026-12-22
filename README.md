@@ -18,12 +18,12 @@ i run Nicholas Game Productions and NicholasSMP. lately i've been working on bro
 
 | project | about |
 | :--- | :--- |
-| **[NGP Hub](https://nicholasgp.lol/)** | my main site, custom profiles, music, Discord presence and dev tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-hub) |
+| **[NGP Hub](https://nicholasgp.lol/)** | my main site, custom profiles, [music](https://nicholasgp.lol/music/), Discord presence and [dev tools](https://nicholasgp.lol/tools/). [source](https://github.com/nicholasgameproductions-rgb/ngp-hub) |
 | **[NGP Client R20](https://nicholasgp.lol/client/)** | custom Eaglercraft 1.12.2 client with music, themes, graphics settings and controller support. [WASM](https://nicholasgp.lol/client/wasm/) / [JS](https://nicholasgp.lol/client/js/) / [source](https://github.com/nicholasgameproductions-rgb/ngpclientfr) |
 | **[NicholasSMP](https://nicholasgp.lol/server/)** | Season 3 of my survival server, with custom plugins, dungeons and minigames. [status bot](https://github.com/nicholasgameproductions-rgb/nicholasSMPstatus) |
-| **[NGP Connect](https://chat.nicholasgp.lol/)** | DMs, communities, voice calls, screen sharing and customizable profiles. |
-| **[ngpmath](https://math.nicholasgp.lol/)** | browser games, favorites, history and a bit of snow. [source](https://github.com/nicholasgameproductions-rgb/ngpmath) |
-| **[NGP AI](https://ai.nicholasgp.lol/)** | cloud AI chat workspace with multiple models, research and coding tools. [source](https://github.com/nicholasgameproductions-rgb/ngp-ai) |
+| **[NGP Connect](https://chat.nicholasgp.lol/)** | DMs, calls, screen sharing and a moderation queue for server staff. [source](https://github.com/nicholasgameproductions-rgb/ngp-connect) |
+| **[ngpmath](https://math.nicholasgp.lol/)** | browser games, favorites, a sortable Play later queue and a bit of snow. [source](https://github.com/nicholasgameproductions-rgb/ngpmath) |
+| **[NGP AI](https://ai.nicholasgp.lol/)** | cloud AI chat with research, coding tools and drafts that stay in your tab. [source](https://github.com/nicholasgameproductions-rgb/ngp-ai) |
 | **[FRAI](https://frai-ngp.woollyravioli17.chatgpt.site/)** | separate experimental AI project where i'm working on my own Transformer and reasoning system. |
 | **[NGP Typing SVG](https://ngp-typing-svg.nicholasgameproductions.workers.dev/)** | my animated text generator for SVG and GIF embeds (including the one above). [source](https://github.com/nicholasgameproductions-rgb/ngp-typing-svg) |
 
@@ -35,10 +35,10 @@ i run Nicholas Game Productions and NicholasSMP. lately i've been working on bro
 
 survival with no keep inventory, custom dungeons, clans, bounties, maces, player orders, economy, FFA, crates, oneblock and minigames.
 
-**join:**
+**join NicholasSMP**
 
 ```
-play.nicholasgp.lol
+nicholasgp.eagler.host
 ```
 
 [server info](https://nicholasgp.lol/server/) · [play in browser](https://nicholasgp.lol/client/) · [vote](https://topeaglerservers.com/vote/2fd704c0)
